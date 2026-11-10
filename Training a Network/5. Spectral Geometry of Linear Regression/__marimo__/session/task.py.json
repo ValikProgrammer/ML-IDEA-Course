@@ -1,21 +1,14 @@
 {
   "version": "1",
   "metadata": {
-    "marimo_version": "0.24.0",
+    "marimo_version": "0.25.1",
     "script_metadata_hash": null
   },
   "cells": [
     {
       "id": "Hbol",
       "code_hash": "6005f0a5594ca93889c50d92fa881269",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -47,27 +40,13 @@
     {
       "id": "bkHC",
       "code_hash": "266533b482121c3bc5d4f6a933338303",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "lEQa",
       "code_hash": "005a2adc1be2d77cd7bb7c53ce2802eb",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -86,27 +65,13 @@
     {
       "id": "Xref",
       "code_hash": "aaab53c495f5e8aeae732f663ff6229a",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "SFPL",
       "code_hash": "dc023ac52623004ad5c507219bda3a2f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -130,15 +95,8 @@
     },
     {
       "id": "Kclp",
-      "code_hash": "aab5ee9053f3408d726251820b024ade",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "code_hash": "94de03f4ad730a9db3e18d767d68fe05",
+      "outputs": [],
       "console": []
     },
     {
