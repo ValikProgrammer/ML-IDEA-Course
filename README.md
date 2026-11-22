@@ -7,6 +7,16 @@ All commands below are run from this folder (the course root).
 PY=/home/vector/Desktop/NUP/ML/venv/bin/python
 ```
 
+## Quick start (open in the browser)
+
+```sh
+PYTHONPATH="$PWD" /home/vector/Desktop/NUP/ML/venv/bin/python -m jupyter lab
+```
+
+```sh
+PYTHONPATH="$PWD" /home/vector/Desktop/NUP/ML/venv/bin/python -m marimo edit .
+```
+
 ## Open the whole course in the browser (Jupyter)
 
 Start Jupyter **from the course root**, not from a task folder. The file browser

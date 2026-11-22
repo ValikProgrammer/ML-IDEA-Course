@@ -24,5 +24,8 @@ files:
     visible: false
     is_binary: true
     learner_created: false
+  - name: .ipynb_checkpoints/task-checkpoint.ipynb
+    visible: true
+    learner_created: true
 status: Unchecked
 record: -1
